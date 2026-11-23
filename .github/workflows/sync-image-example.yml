@@ -37,6 +37,6 @@ jobs:
     - name: Use Skopeo Tools Sync Image to Docker Hub
       run: |
         #!/usr/bin/env bash
-        skopeo copy docker://grafana/grafana:13.3.1-distroless docker://registry.cn-hangzhou.aliyuncs.com/henry-public/grafana:13.3.1-distroless
+        skopeo copy docker://victoriametrics/operator:config-reloader-v0.75.2 docker://registry.cn-hangzhou.aliyuncs.com/victoriametrics/operator:config-reloader-v0.75.2
       
 

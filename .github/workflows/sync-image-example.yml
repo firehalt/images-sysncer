@@ -37,5 +37,4 @@ jobs:
     - name: Use Skopeo Tools Sync Image to Docker Hub
       run: |
         #!/usr/bin/env bash
-        skopeo copy docker://victoriametrics/victoria-logs:v1.55.0 docker://registry.cn-hangzhou.aliyuncs.com/henry-public/victoriametrics:victoria-logs-v1.55.0
-
+        skopeo copy docker://victoriametrics/vlagent:v1.55.0 docker://registry.cn-hangzhou.aliyuncs.com/henry-public/victoriametrics:vlagent-v1.55.0

@@ -37,5 +37,5 @@ jobs:
     - name: Use Skopeo Tools Sync Image to Docker Hub
       run: |
         #!/usr/bin/env bash
-        skopeo copy docker://jenkins/jenkins:2.595-slim-jdk25  docker://registry.cn-hangzhou.aliyuncs.com/henry-public/jenkins:2.595-slim-jdk25   
-        skopeo copy docker://kiwigrid/k8s-sidecar:2.14.3  docker://registry.cn-hangzhou.aliyuncs.com/henry-public/k8s-sidecar:2.14.3
+        skopeo copy docker://us-central1-docker.pkg.dev/keephq/keep/keep-api:latest  docker://registry.cn-hangzhou.aliyuncs.com/henry-public/keep-api:latest   
+        skopeo copy docker://us-central1-docker.pkg.dev/keephq/keep/keep-ui:latest docker://registry.cn-hangzhou.aliyuncs.com/henry-public/keep-ui:latest

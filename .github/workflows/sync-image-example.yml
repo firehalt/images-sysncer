@@ -33,9 +33,12 @@ jobs:
         username: ${{ secrets.DOCKER_USERNAME_HENRY }}
         password: ${{ secrets.DOCKER_PASSWORD_HENRY }}
         logout: false
-        
+       #public-henry存放运维相关的
+       #lib-henry存放常用公共库镜像，比如nginx,java,kafka这种
+       #other-henry存放第三方的
+       #registry.cn-hangzhou.aliyuncs.com/other-henry/软件镜像名称：版本
     - name: Use Skopeo Tools Sync Image to Docker Hub
       run: |
         #!/usr/bin/env bash
-        skopeo copy docker://us-central1-docker.pkg.dev/keephq/keep/keep-api:latest  docker://registry.cn-hangzhou.aliyuncs.com/other-henry/keep-api:latest   
-        skopeo copy docker://us-central1-docker.pkg.dev/keephq/keep/keep-ui:latest docker://registry.cn-hangzhou.aliyuncs.com/other-henry/keep-ui:latest
+        skopeo copy docker://us-central1-docker.pkg.dev/keephq/keep/keep-api:latest  docker://registry.cn-hangzhou.aliyuncs.com/other-henry/keep:keep-api-latest   
+        skopeo copy docker://us-central1-docker.pkg.dev/keephq/keep/keep-ui:latest docker://registry.cn-hangzhou.aliyuncs.com/other-henry/keep:keep-ui-latest

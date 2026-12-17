@@ -38,4 +38,5 @@ jobs:
     - name: Use Skopeo Tools Sync Image to Docker Hub
       run: |
         #!/usr/bin/env bash
-        skopeo copy docker://victoriametrics/vmauth:v1.155.0 docker://registry.cn-hangzhou.aliyuncs.com/public-henry/victoriametrics:vmauth-v1.155.0
+        skopeo copy docker://jenkins/jenkins:2.595-slim-jdk25                   docker://registry.cn-hangzhou.aliyuncs.com/lib-henry/jenkins:2.595-slim-jdk25
+        skopeo copy docker://jenkins/inbound-agent:3398.v6017b_7079644-1-jdk25  docker://registry.cn-hangzhou.aliyuncs.com/lib-henry/jenkins:inbound-agent-3398.v6017b_7079644-1-jdk25

@@ -37,5 +37,5 @@ jobs:
     - name: Use Skopeo Tools Sync Image to Docker Hub
       run: |
         #!/usr/bin/env bash
-        skopeo copy docker://us-central1-docker.pkg.dev/keephq/keep/keep-api:latest  docker://registry.cn-hangzhou.aliyuncs.com/henry-public/keep-api1:latest   
-        skopeo copy docker://us-central1-docker.pkg.dev/keephq/keep/keep-ui:latest docker://registry.cn-hangzhou.aliyuncs.com/henry-public/keep-ui1:latest
+        skopeo copy docker://us-central1-docker.pkg.dev/keephq/keep/keep-api:latest  docker://registry.cn-hangzhou.aliyuncs.com/other-henry/keep-api:latest   
+        skopeo copy docker://us-central1-docker.pkg.dev/keephq/keep/keep-ui:latest docker://registry.cn-hangzhou.aliyuncs.com/other-henry/keep-ui:latest
